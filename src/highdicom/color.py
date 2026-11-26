@@ -205,7 +205,7 @@ def _xyz_to_lab(x: float, y: float, z: float) -> tuple[float, float, float]:
     l_star: float
         Lightness value in the range 0.0 (black) to 100.0 (white).
     a_star: float
-        Red-green value from -128.0 (red) to 127.0 (green).
+        Red-green value from -128.0 (green) to 127.0 (red).
     b_star: float
         Blue-yellow value from -128.0 (blue) to 127.0 (yellow).
 
@@ -249,7 +249,7 @@ def _lab_to_xyz(
     l_star: float
         Lightness value in the range 0.0 (black) to 100.0 (white).
     a_star: float
-        Red-green value from -128.0 (red) to 127.0 (green).
+        Red-green value from -128.0 (green) to 127.0 (red).
     b_star: float
         Blue-yellow value from -128.0 (blue) to 127.0 (yellow).
 
@@ -302,7 +302,7 @@ def _rgb_to_lab(r: float, g: float, b: float) -> tuple[float, float, float]:
     l_star: float
         Lightness value in the range 0.0 (black) to 100.0 (white).
     a_star: float
-        Red-green value from -128.0 (red) to 127.0 (green).
+        Red-green value from -128.0 (green) to 127.0 (red).
     b_star: float
         Blue-yellow value from -128.0 (blue) to 127.0 (yellow).
 
@@ -327,7 +327,7 @@ def _lab_to_rgb(
     l_star: float
         Lightness value in the range 0.0 (black) to 100.0 (white).
     a_star: float
-        Red-green value from -128.0 (red) to 127.0 (green).
+        Red-green value from -128.0 (green) to 127.0 (red).
     b_star: float
         Blue-yellow value from -128.0 (blue) to 127.0 (yellow).
 
@@ -409,7 +409,7 @@ class CIELabColor:
         l_star: float
             Lightness value in the range 0.0 (black) to 100.0 (white).
         a_star: float
-            Red-green value from -128.0 (red) to 127.0 (green).
+            Red-green value from -128.0 (green) to 127.0 (red).
         b_star: float
             Blue-yellow value from -128.0 (blue) to 127.0 (yellow).
 
@@ -421,8 +421,8 @@ class CIELabColor:
             )
         if a_star < -128.0 or a_star > 127.0:
             raise ValueError(
-                'Value for "a_star" must lie between -128.0 (red) and 127.0'
-                ' (green).'
+                'Value for "a_star" must lie between -128.0 (green) and 127.0'
+                ' (red).'
             )
         if b_star < -128.0 or b_star > 127.0:
             raise ValueError(
